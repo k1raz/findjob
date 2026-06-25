@@ -1,0 +1,23 @@
+[companies]
+list = [
+    "1password", "amazon", "aws", "apple", "atlassian", "cloudflare", "datadog",
+    "discord", "dropbox", "figma", "google", "meta", "microsoft", "mozilla",
+    "npm", "shopify", "sentry", "stripe", "vercel", "zed-industries",
+    "relativity-space", "firefly-aerospace", "teleport", "oso", "ditto",
+    "brave-software", "github", "system76", "solana", "near", "hugging-face",
+    "deepgram", "lancedb", "iron-oxide", "fastly", "tenx", "kraken",
+    "helsing", "parity-technologies", "proton", "amo", "mainmatter", "tweede-golf",
+    "ferrisoft", "polars", "ruag", "coralogix", "deliveroo", "stockly",
+    "meilisearch", "rerun", "embark-studios", "yalantis", "serokell",
+    "peiko", "roonyx", "scand", "softstack", "keenethics", "innowise-group",
+    "huawei", "bytedance", "tiktok", "ant-group", "agora", "pingcap", "caddi",
+    "mujin", "lexxpluss", "estie", "crypto-com", "affinidi", "tron-dao",
+    "amber-group", "paypay-card", "starley", "okx", "razer", "coupang",
+    "labbase", "datachain", "nearme", "flatt-security", "espressif", "ant-financial",
+    "PrimeIntellect", "Scale%20Army%20Careers", "abridge", "airwallex", "alan",
+    "ashby", "backpack", "blog", "candidhealth", "careers", "clipboard",
+    "cohere", "conduit", "customers", "deel", "docs", "evenup", "g2i",
+    "hackerone", "harvey", "hcompany", "helpscout", "incident-io", "linear",
+    "notable", "notion", "openai", "permitflow", "posthog", "qualified",
+    "ramp", "real", "replit", "snowflake", "solace", "suno", "vanta", "writer"
+]

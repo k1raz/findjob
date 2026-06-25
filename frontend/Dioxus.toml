@@ -1,0 +1,22 @@
+[application]
+name = "frontend"
+asset_dir = "assets"
+
+[web.app]
+title = "Job Invite Tool"
+
+[web.watcher]
+watch_path = ["src", "assets"]
+reload_html = true
+index_on_404 = true
+
+[web.resource]
+style = []
+script = []
+dev = []
+tailwind = "src/input.css"
+
+[bundle]
+identifier = "com.job-invite-tool.frontend"
+publisher = "k1raz"
+resources = []

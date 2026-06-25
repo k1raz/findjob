@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-black text-gray-300 antialiased;
+  }
+}
+
+.text-orange {
+  color: #FF6B00;
+}
+
+.bg-orange {
+  background-color: #FF6B00;
+}
+
+.border-orange {
+  border-color: #FF6B00;
+}
+
+#particles-js canvas {
+  display: block;
+  vertical-align: bottom;
+}

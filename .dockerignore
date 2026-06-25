@@ -1,0 +1,11 @@
+target/
+.git/
+.venv/
+venv/
+node_modules/
+.idea/
+.vscode/
+frontend/target/
+frontend/node_modules/
+*.log
+.env
